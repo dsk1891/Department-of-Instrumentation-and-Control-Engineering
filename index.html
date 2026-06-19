@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Department of Instrumentation and Control Engineering</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #eef2f3;
+}
+
+header {
+    background: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    
+}
+
+.img img {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+}
+
+h2 {
+    color: #0077b6;
+}
+
+iframe {
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    background: #0077b6;
+    color: white;
+    padding: 10px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    iframe {
+        height: 200px;
+    }
+}
+
+.img {
+    text-align: center;
+}
+
+/*        -------------------------      */
+.faculty{
+    width: 70%;
+    margin: auto;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 50px;
+}
+
+.faculty-col{
+    flex-basis: 31%;
+    border-radius: 5px;
+    margin-bottom: 5%;
+    text-align: left;
+}
+
+.faculty-col img{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.designation {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.name {
+    font-size: 20px;
+    text-align: left;
+}
+
+.qualification {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    
+}
+
+.contact {
+    font-size: 14px;
+    color: #333;
+    
+}
+
+/* Slider container */
+.slider {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Slides */
+.slides {
+    display: flex;
+     gap: 20px; /* space between images */
+    width: 300%;
+    animation: slide 15s infinite;
+}
+
+.slides img {
+    width: 500px;
+    height: 300px;
+     border-radius: 10px; /* optional nice look */
+    
+}
+
+/* Animation */
+@keyframes slide {
+    0% {margin-left: 0;}
+    33% {margin-left: -100%;}
+    66% {margin-left: -200%;}
+    100% {margin-left: 0;}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="head">
+    <h1>COEP Technological University</h1>
+    </div>
+    <h1>Department of Instrumentation and Control Engineering</h1>
+    <div class="slider">
+    <div class="slides">
+        <img src="deptfronts.jpg">
+        <img src="backsidecapusarea.jpg">
+        <img src="frontsidearea.jpg">
+    </div>
+</div>
+    <!--<div class="img"><img src="deptfronts.jpg">
+    </div>-->
+</header>
+
+<div class="container">
+    <h2>About</h2>
+    <p>Instrumentation and Control (I&C) Engineering is the branch 
+       of engineering that designs, builds, and manages the systems used to measure, monitor, and automate physical processes.
+       It acts as the "brain and nervous system" of modern manufacturing, ensuring industrial facilities run safely, efficiently, and with optimal output.
+    </p>
+    <!-------------------ABOUT DEPARTMENT---------------------->
+ <section class="faculty">
+            <h1>Faculty Directory</h1>
+            <p>Academic profiles shaped in a research-led environment with industrial relevance,
+               mentorship, and institutional outcomes.</p>
+            <div class="row">
+                <div class="faculty-col">
+                    <img src="shendge.jpg">
+                <h3 class="designation"> HEAD OF THE DEPARTMENT </h3>
+                <h3 class="designation">Associate Professor</h3>
+                <h2 class="name">Dr. Pramod D. Shendge</h2>
+                <p class="qualification">
+                    Ph.D. in Instrumentation Engineering<br>
+                    1.Control Systems<br>
+                    2.Industrial Automation</p>
+
+                <p class="contact">
+            ✉ pds.instru@coeptech.ac.in <br>
+            ☎ +91 02025507035
+            </p>
+        </div>
+            <div class="faculty-col">
+                <img src="rohini-mudhalwadkar.jpg">
+                <h3 class="designation">Associate Professor</h3>
+            <h2 class="name">Dr.Rohini P. Mudhalwadkar</h2>
+            <p class="qualification">
+            Ph.D. in Analytical Instrumentation<br>
+            1.Analytical Instrumentation<br>
+            2.Sensors
+            </p>
+            <p class="contact">
+            ✉ rpm.instru@coeptech.ac.in <br>
+            ☎ +91 02025507608
+            </p>
+                </div>
+                <div class="faculty-col">
+                    <img src="uttam-chaskar.jpg">
+                    <h3 class="designation">Associate Professor</h3>
+            <h2 class="name">Dr. Uttam M. Chaskar</h2>
+            <p class="qualification">
+            Ph.D. in Biomedical Instrumentation<br>
+            1.Biomedical Instrumentation<br>
+            2.Medical Electronics</p>
+            <p class="contact">
+            ✉ umc.instru@coeptech.ac.in<br>
+            ☎ +91 02025507603
+            </p>
+                </div>
+            </div>
+        </section>
+        <section class="faculty">
+            <div class="row">
+                   <div class="faculty-col">
+                    <img src="chetankumar-patil.jpg">
+                <h3 class="designation">Associate Professor</h3>
+                <h2 class="name">Prof. Chetankumar Y. Patil</h2>
+                <p class="qualification">
+                    Ph.D. in Signal Processing<br>
+                    1.Signal Processing, Digital Filters<br>
+                    2.Sensor Signal Conditioning</p>
+                <p class="contact">
+            ✉ cyp.instru@coeptech.ac.in <br>
+            ☎ +91 02025507609
+            </p>
+        </div>
+            <div class="faculty-col">
+                <img src="sonawane.jpg">
+                <h3 class="designation">Associate Professor</h3>
+            <h2 class="name">Prof. Dayaram N. Sonawane</h2>
+            <p class="qualification">
+            Ph.D. in Control Systems<br>
+            1.Embedded Systems<br>
+            2.Model Predictive Control,Optimization
+            </p>
+            <p class="contact">
+            ✉ dns.instru@coeptech.ac.in <br>
+            ☎ +91 02025507036
+            </p>
+                </div>
+                <div class="faculty-col">
+                    <img src="rajendra-kokate.jpg">
+                    <h3 class="designation">Associate Professor</h3>
+            <h2 class="name">Prof. Rajendra D. Kokate</h2>
+            <p class="qualification">
+            Ph.D. in Instrumentation<br>      
+            1.Process Instrumentation<br>
+            2.Sensors & Measurement Systems</p>
+            <p class="contact">
+            ✉ rdk.instru@coeptech.ac.in<br>
+            ☎ +91 02025507605</p>
+            </div>
+            </div>
+        </section>
+        <section class="faculty">
+            <div class="row">
+                   <div class="faculty-col">
+                    <img src="sanjaykumar-patil.jpg">
+                <h3 class="designation">Associate Professor</h3>
+                <h2 class="name">Prof. Sanjaykumar L. Patil</h2>
+                <p class="qualification">
+                    Ph.D. in Power Electronics<br>
+                    1.Power Electronics<br>
+                    2.Power Conversion & Drives</p>
+                <p class="contact">
+            ✉ slp.instru@coeptech.ac.in <br>
+            ☎ +91 02025507610
+            </p>
+        </div>
+            <div class="faculty-col">
+                <img src="amruta-deshpande.jpg">
+                <h3 class="designation">Assistant Professor</h3>
+            <h2 class="name">Dr. Amruta S. Deshpande</h2>
+            <p class="qualification">
+            Ph.D. in Process Control<br>
+            1.Process Control & Automation<br>
+            2.Renewable Energy Control
+            </p>
+            <p class="contact">
+            ✉ asd.instru@coeptech.ac.in <br>
+            ☎ +91 02025507607
+            </p>
+                </div>
+                <div class="faculty-col">
+                    <img src="ketaki-ghodinde.jpg">
+                    <h3 class="designation">Assistant Professor</h3>
+            <h2 class="name">Mrs. Ketaki A. Ghodinde</h2>
+            <p class="qualification">
+            M.Tech in Instrumentation<br>      
+            1.Building Automation<br>
+            2.Smart Sensors</p>
+            <p class="contact">
+            ✉ ssk.instru@coeptech.ac.in<br>
+            ☎ +91 02025507604</p>
+            </div>
+            </div>
+        </section>
+         <section class="faculty">
+            <div class="row">
+                   <div class="faculty-col">
+                    <img src="girish-lakhekar.jpg">
+                <h3 class="designation">Assistant Professor</h3>
+                <h2 class="name">Dr. Girish V. Lakhekar</h2>
+                <p class="qualification">
+                    Ph.D. in Control and Robotics<br>
+                    1.Robotics & Control,Process Control<br>
+                    2.Robust Control,Fuzzy Logic<br>
+                    3.Neural Networks</p>
+                <p class="contact">
+            ✉ gvl.instru@coeptech.ac.in <br>
+            ☎ +91 02025507613
+            </p>
+        </div>
+            <div class="faculty-col">
+                <img src="meera-khandekar.jpg">
+                <h3 class="designation">Assistant Professor</h3>
+            <h2 class="name">Mrs. Meera A. Khandekar</h2>
+            <p class="qualification">
+            M.E. in Instrumentation Engineering<br>
+            1.Process Instrumentation<br>
+            2.Control Systems
+            </p>
+            <p class="contact">
+            <br>
+            ✉ mgl.instru@coeptech.ac.in <br>
+            ☎ +91 02025507606
+            </p>
+                </div>
+                <div class="faculty-col">
+                    <img src="nikhila-patil.jpg">
+                    <h3 class="designation">Assistant Professor</h3>
+            <h2 class="name">Mrs. Nikhila Patil</h2>
+            <p class="qualification">
+            M.Tech in Instrumentation<br>      
+            1.Sensor Design<br>
+            2.Flexible Electronics<br>
+            3.Gas Sensors</p>
+            <p class="contact">
+            ✉ pnl.instru@coeptech.ac.in<br>
+            ☎ +91 02025507601</p>
+            </div>
+            </div>
+        </section>                      
+
+    <h2>Watch Video</h2>
+     <p>
+        👉 
+        <a href="https://www.youtube.com/watch?v=ZZxaMiNafx4" target="_blank">
+            Click here to watch on YouTube
+        </a>
+    </p>
+    <h2>Or Watch Here</h2>
+    <iframe src="https://www.youtube.com/embed/ZZxaMiNafx4"
+        title="YouTube video" allowfullscreen>
+    </iframe>
+
+</div>
+
+<footer>
+    <p>© 2026 Made By Dikshant Kamble ❤️</p>
+</footer>
+
+</body>
+</html>
